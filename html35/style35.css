@@ -1,0 +1,19 @@
+.title{
+color: green;
+font-family:'Times New Roman', sans-serif;
+text-align: center;}
+
+
+.title1{
+color: magenta;
+font-style: oblique;
+font-weight: 900;
+text-decoration: underline;}
+
+body{
+background-color: lawngreen; }
+
+img{
+margin-left: 250px;}
+a{
+margin-left: 200px;}

@@ -1,0 +1,14 @@
+
+
+a{display: inline-block; background-color: black; width: 100;text-align: center;
+margin-right: 20px;
+color: lightblue;}
+h1{border: 5px solid #792aff;text-align:center;background-color:magenta;}
+img{border: 90px solid #792aff;margin: 200px ; background-color:blue;}
+p{color:red;background-color:skyblue;margin: 100px;padding: 100px; }
+h2{text-align:center;background-color:magenta;}
+h3{display:block;background-color:yellow;padding: 50px;width: 200px;height: 50px;}
+h4{display:inline;background-color:lightgreen;}
+.guitar{backgroun-color:lightgreen;
+width:400px;
+color: cyan}

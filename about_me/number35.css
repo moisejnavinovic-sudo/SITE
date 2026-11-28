@@ -1,0 +1,23 @@
+body{
+background-color: lightblue;}
+
+.title{
+color: blue;
+text-decoration: underline;
+text-decoration: overline;
+text-align: center;}
+
+a{
+font-size: 30px;
+color: green;}
+
+.title1{
+font-size: 30px;
+color: red;
+font-weight: 900;
+margin-left: 150px;}
+
+
+.title2{
+margin-left: 250px;}
+

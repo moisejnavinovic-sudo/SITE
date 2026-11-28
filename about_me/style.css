@@ -1,0 +1,17 @@
+.title{color:purple;}
+#name{color:lightskyblue;}
+*{margin:5}
+p{border: 5px solid #792aff;}
+img{margin-left: 100px;margin-top:50px; }
+img{padding:50px 30px }
+img{background-color:#792aff;}
+p{display:inline-block;background-color:magenta;width: 200px;height:100px}
+/*a{ display:block;background-color:cyan;width:200px;height:100px;}*/
+a{display:inline-block;background-color:violet;width:100px;text-align:center;margin-right:20px
+color:width}
+<hr>
+*{margin: 0;}
+.header{background-color: magenta;
+height: 400px;
+color: yellow
+;}

@@ -1,0 +1,276 @@
+@import url('https://fonts.googleapis.com/css2?family=Jersey+10+Charted&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{margin: 0 auto;
+font-family: 'Monserrat', sans-serif;}
+
+body{
+background-color: #222222;}
+
+header{height: 200vh;}
+
+.header-block{
+height: 100hv;
+max-width: 1200px;
+position: relative;}
+
+nav{
+display: flex;
+justify-content; space-between;
+align-items: center;
+height: 100;}
+
+.logo{
+font-weight: 900;
+font-size: 50px;
+color: magenta;}
+
+.links{
+display: flex;
+justify-content: space-between;
+width: 600px;}
+.link{
+color: cyan;
+text-decoration: none;
+font-weight: 300;
+font-size: 25px;}
+
+.btn{
+background-color: lightgreen;
+border:none;
+text-decoration:none;
+padding: 20px 40px;
+border-radius: 20px;
+color: darkblue;
+font-weight: 300;
+font-size: 20px;}
+
+.link:hover{
+color: #de8550;}
+
+.btn:hover{
+background-color: cyan;}
+
+.title-block{
+margin-left: 20vw;
+margin-top: 20vh;}
+
+.title{
+font-weight: 600;
+font-size:80px;
+color: #FFFFFF;}
+
+.title b{
+color: #de8559;}
+
+.subtitle{
+font-weight: 300;
+font-size: 30px;
+color: lightblue;
+line-height:30px;
+margin-top: 20px;}
+
+.dateForm{
+width: 700px;
+display: flex;
+flex-direction: column;
+margin-left: 10vw;}
+
+.form-title{
+font-weight: 600;
+font-size: 35px;
+color: magenta;
+text-align: center;
+margin: 30 0;}
+
+input{
+width: 50%;
+height: 30px;
+margin-bottom: 10px;
+border-radius: 10px;
+padding: 5px 20px;
+font-size: 15px;
+outline: none;}
+
+input:focus{
+border: #de8559 3px solid;}
+
+.form-title b{
+color: #de8559;}
+
+.planet{
+height: 40vh;
+width: 60vh;
+position: absolute;
+top: 200px;
+right: 10%;
+left: 100px;
+z-index: 1;}
+
+main{
+max-width: 1200px;
+margin:auto;}
+
+photogallery{
+position:relative;
+min-height: 100vh;}
+
+.block-title{
+font-weight: 600;
+font-size: 60px;
+color: #FFFFFF;
+margin-bottom:100px;}
+
+ .swiper {
+        width: 100%;
+        height: 100%;
+      }
+
+      .swiper-slide {
+        text-align: center;
+        font-size: 18px;
+        background: #444;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      .swiper-slide img {
+        display: block;
+        width: 60%;
+        height: 50%;
+        object-fit: cover;}
+
+        .swiper pagination-bullet{
+        background-color: #FFFFFF;}
+
+        .tariffs{
+        min-height: 100vh;}
+
+        .tariffs-block{
+        display: flex;
+        justify-content: space-around;}
+
+        .tariff{border: 1px solid #de8559;
+        width: 300px;}
+
+        .tariff h3{
+        font-weight: 600;
+        font-size: 30px;
+        text-align: center;
+        margin: 20px;
+        color: magenta;}
+
+        .tariff p{
+        font-weight: 200;
+        font-size: 20px;
+        color: #FFFFFF;
+        text-align: center;
+        padding: 10px 20px;}
+
+        .tariff p b{
+        color: #de8559;}
+
+        .half-circle{
+        width: 100%;
+        position: relative;
+        top:5px;}
+
+        .btn-date{
+        margin-top: 75px;
+        display:block;
+        text-align: center;
+        width: 300px;
+        background-color: #de8559;
+
+        text-decoration: none;
+        padding: 20px 40px;
+        border-radius: 20px;
+        color: #FFFFFF;
+        font-weight: 300;
+        font-size: 25px;}
+
+        footer{
+        width: 100vw;
+        position: relative;}
+
+        .video{
+        height: 100vw;
+        width: 100%;
+        position: relative;
+        object-fit: cover;}
+
+        .video-block::before{
+        content: ' ' ;
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%
+        background-color: rgba(0, 0, 0, 0.6);
+        z-index: 1;}
+
+        .questions-block{
+        position: absolute;
+        top: 0;
+        z-index: 1;
+        width: 100vw;
+        text-align: center;
+        margin-top: 100px;}
+
+        .form2{
+        width: 600px;
+        display: flex;
+        flex-direction: column;}
+
+        .question-title{
+        font-weight: 600;
+        font-size: 70px;
+        color: cyan;
+        text-align: center;
+        margin: 30px;}
+
+        .form-subtitle{
+        font-weight: 300;
+        font-size: 30px;
+        color: magenta;
+        line-height: 50px;
+        margin-bottom: 50px;}
+
+
+        body::before{
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-image: url(images/stars.png);
+        background-repeat: repeat;
+        background-size: contain;
+        z-index: -1;}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

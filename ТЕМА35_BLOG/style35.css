@@ -1,0 +1,36 @@
+body{
+font-family:'Roboto', sans-serif;
+background-color: cyan;}
+
+.blog{
+margin: auto;
+max-width: 800px;}
+
+h1{
+font-size: 50px;
+font-weight: 300;
+color: magenta;
+text-align: center;}
+
+.card{
+margin-bottom: 10px;
+margin-top:50px;
+background-color: lawngreen;
+padding: 10px;
+box-shadow: 7px 7px 7px 7px rgba(5, 5, 5, 5);
+border: none;
+border-radius: 20px;
+text-align: center;}
+
+.blog1{
+margin: auto;
+max-width: 800px;
+text-align: center;}
+
+.card1{
+border: none;
+background-color: purple;
+padding: 10px;
+border-radius: 20px;
+box-shadow: 1px 10px 5px 5px;}
+

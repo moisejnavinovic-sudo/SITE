@@ -1,0 +1,17 @@
+h1{
+font-family: 'Roboto', sans-serif;
+color: magenta;
+text-align: center;}
+
+body{
+background-color: lawngreen;}
+
+a{
+color: darkorchid;
+text-decoration: none;
+font-size: 20px;
+margin-left: 200px;}
+
+img{
+margin-left: 200px;
+margin-top: 200px;}

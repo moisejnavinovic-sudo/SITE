@@ -1,0 +1,60 @@
+*{
+font-family: Verdana; Geneva; Tahoma, sans-serif;}
+
+*card{
+border: 2px solid black;
+width: 500px;
+display: flex;
+box-shadow: 7px 7px black;}
+
+.size{
+display: flex;
+justify-content: space-between;
+width: 200px;
+align-items: center;}
+
+.btn-size{
+width: 60px;
+height: 40px;
+border-radius: 10px;
+background-color: lawngreen;
+color: blue;
+font-size: 20px;}
+
+.btn-size: hover{
+background-color: lawngreen;}
+
+.counter{
+display: flex;
+align-items: center;}
+
+#value{
+margin: 0 10px;}
+
+.price{
+margin-left: 30px;
+font-size: 25px;}
+
+
+#buy{
+background-color: lawngreen;
+color: magenta;
+width: 90%;
+height: 40px;
+border-radius: 10px;
+font-size: 20px;}
+
+
+.active{
+background-color: lawngreen;}
+
+.card-info{
+margin-left: 300px;
+position: relative;
+bottom: 300px;
+box-shadow: 0px 1px 20px rgba(1, 1, 1, 1);
+background-color: cyan;
+padding: 10px;
+margin-right: 40px;
+border-radius: 20px;}
+

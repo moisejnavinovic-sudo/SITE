@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Шалом всем</title>
+     <link rel = 'stylesheet' href = 'mars.css'>
+
+<link
+  rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css">
+
+<link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+
+</head>
+
+
+
+<body class =  'animate__animated animate__backInDown'>Hello</body>
+
+
+
+<body>
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+
+
+
+
+   <header>
+       <section class = 'header-block'>
+          <nav>
+              <p class = 'logo'>MARS</p>
+              <div class = 'links'>
+                  <a href= '' class = 'link'>Тарифы</a>
+                  <a href= '' class = 'link'>Фотогалерея</a>
+
+
+
+
+                  <a href= '' class = 'link'>Задать вопрос</a>
+              </div>
+              <a href= '' class = 'btn'>Забронировать</a>
+
+          </nav>
+<div class = 'title-block'>
+
+<h1 class = 'title' >На <b> Марсе </b>классно</h1>
+<p class = 'subtitle'>Присоединяйся к команде или собирай свою <br>
+    и отправляйся в лагерь на Красную планету</p>
+
+
+    <audio src = 'images/Honey.mp3'  loop autoplay controls  ></audio>
+
+           </div>
+       </section>
+
+<section class = 'header-block'>
+    <form class = 'dateForm'>
+      <h2 class = 'form-title' onclick = 'confirm()'>Выбери дату и забронируй <b>путешествие</b></h2>
+
+       <input type = 'date' placeholder = 'Дата'/>
+       <input type = 'text' placeholder = 'Имя'/>
+       <input type = 'tel'onclick = 'confirm()' placeholder = 'Телефон'/>
+       <a href = '' class = 'btn' onclick = 'confirm()'>Найти тур</a>
+
+
+
+
+<script >
+    function confirm(){
+    alert('Your action is confirmed')}
+</script>
+
+<!--<img class = 'planet' src =  'images/mars.jpg' alt = ' '>-->
+
+
+
+
+
+
+
+    </form>
+</section>
+
+
+</header>
+
+   <main>
+       <section class = 'tariffs'>
+           <h1 class = 'block-title'>Тарифы</h1>
+           <div class = 'tariffs-block'>
+               <div class = 'tariff'>
+                   <h3>Эконом</h3>
+                   <p>Для тех,кому важнее <br> <b>куда</b></p>
+                   <p>Вы полетите на многоместном шатле</p>
+                   <h3>XXX $</h3>
+                   <img class = 'half-circle' src = 'images/half-circle.png' alt = ''>
+               </div>
+
+               <div class = 'tariff'>
+                   <h3>Бизнесс</h3>
+                   <p>Для тех,кому важнее <br> <b>комфорт</b></p>
+                   <p>Шатл рассчитан на 10 человек</p>
+                   <h3>XXX $</h3>
+                   <img class = 'half-circle' src = 'images/half-circle.png' alt = ''>
+               </div>
+
+               <div class = 'tariff'>
+                   <h3>VIP</h3>
+                   <p>Для тех,кому важнее <br> <b>уединение</b></p>
+                   <p>Приватный шатл,только вы и космос</p>
+                   <h3>XXX $</h3>
+                   <img class = 'half-circle' src = 'images/half-circle.png' alt = ''>
+               </div>
+
+           </div>
+
+           <a href = '' class = 'btn-date'>Выбери дату</a>
+
+
+       </section>
+       <section class = 'photogallery'>
+
+               <h1 class = 'block-title'>
+                  Фотогалерея </h1>
+
+ <div class="swiper mySwiper">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide"><img src = 'images/mars1.jpg'></div>
+        <div class="swiper-slide"><img src = 'images/mars2.jpg'></div>
+        <div class="swiper-slide"><img src = 'images/mars3.jpg'></div>
+
+
+
+        <div class="swiper-slide"><img src = 'images/marc11.jpg'></div>
+        <div class="swiper-slide"><img src = 'images/marc4.jpg'></div>
+        <div class="swiper-slide"><img src = 'images/marc5.jpg'></div>
+        <div class="swiper-slide"><img src = 'images/marc6.jpg'></div>
+        <div class="swiper-slide"><img src = 'images/marc7.jpg'></div>
+        <div class="swiper-slide"><img src = 'images/marc10.jpg'></div>
+      </div>
+      <div class="swiper-button-next"></div>
+      <div class="swiper-button-prev"></div>
+
+
+    </div>
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.js"></script>
+
+    <!-- Initialize Swiper -->
+    <script>
+      var swiper = new Swiper('.mySwiper', {
+        navigation: {
+          nextEl: '.swiper-button-next',
+          prevEl: '.swiper-button-prev',
+        },
+      });
+    </script>
+
+
+
+
+
+
+       </section>
+
+
+
+   </main>
+   <footer>
+
+
+
+
+       <div class = 'video-block'>
+           <video class = 'video' src = 'images/racket.mp4' autoplay loop muted></video>
+       </div>
+
+      <div class = 'questions-block'>
+
+    <h1 class = 'question-title'>Остались вопросы?</h1>
+
+    <form class = 'form2'>
+
+        <h2 class = 'form-subtitle'>Напиши нам и мы сможем подобрать<br>оптимальные условия поездки</h2>
+
+        <input type = 'text' placeholder = 'Имя'/>
+
+        <input type = 'tel' placeholder = 'Телефон'/>
+
+        <a href = '' class = 'btn'>Полетели</a>
+    </form>
+</div>
+
+   </footer>
+
+
+
+</body>
+
+</html>
