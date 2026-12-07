@@ -1,0 +1,79 @@
+@import url('https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&display=swap');
+
+*{margin: 0;
+font-family: 'Inter' sans-serif;}
+
+section{
+background-position: center;
+background-repeat: no-repeat;
+background-size: cover;
+position: relative;}
+
+#main{
+background-image: url(img/bgMAIN.png);}
+
+#about{
+background-image: url(img/bgABOUT.png);}
+
+#skills{
+background-image: url(img/bgSKILLS.png);}
+
+#works{
+background-image: url(img/bgWORKS.png);}
+
+#comments{
+background-image: url(img/bgCOMMENTS.png);}
+
+.main-block, .about-block, skills-block, .works-block, comments-block{
+display: flex;
+justify-content: center;
+align-items: center;
+min-height: 70vh;}
+
+.main-block{
+flex-direction: column;
+height: 100vh;}
+
+.main-content{
+background-image: url(img/form1.png);
+background-repeat: no-repeat;
+background-size: contain;
+width: 749px;
+height: 223px;
+padding-left: 30px;}
+
+.main-title{
+color: #2B2D35;
+font-size: 60px;
+padding-top: 67px;
+display: flex;
+justify-content: center;}
+
+.main-subtitle{
+color: #2B2D35;
+font-size: 20px;
+font-family: 'Comfortaa';
+display: flex;
+justify-content: center;}
+
+.button{
+width: 200px;
+height: 60px;
+border-radius: 100px;
+border: 2px solid black;
+margin-top: 20px;
+box-shadow:5px 5px magenta;;
+display: flex;
+justify-content: center;
+align-items: center;
+background: lawngreen;}
+
+.button a{
+font-size: 25px;
+text-decoration: none;}
+
+.button{
+transition: 0.5s;}
+
+.button:hover{
+background: yellow;}

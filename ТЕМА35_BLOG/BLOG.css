@@ -1,0 +1,55 @@
+body{
+font-family: 'Roboto', sans-serif;
+font-style: oblique;
+line-height: 1.6;
+background-color: cyan;
+color: navy;}
+
+.blog{
+margin: auto;
+max-width: 900px;}
+
+h1{
+font-size: 50px;
+font-weight: 500;
+color: blue;
+text-align: center;}
+
+.card{
+padding: 20px;
+margin-bottom: 30px;
+background-color: lawngreen;
+box-shadow: 0 2px 19px rgba(0, 0, 0, 5);
+border: 3px solid darkblue;
+border-radius: 20px;}
+
+a{
+text-decoration: none;}
+
+.title1{
+margin: auto;
+max-width: 800;
+border: 5px solid black;
+text-align: center;
+border-radius: 20px;
+height: 200px;
+line-height: 0.5;}
+
+.picture{
+display: flex;
+align-items: center;
+justify-content: space-between;
+margin-bottom: 50px;
+background-color: violet;
+border: 2px solid blue;
+box-shadow: 3px 3px 3px;
+margin-top: 120px;}
+
+a{
+font-size: 20px;}
+
+h4{
+font-size: 40px;}
+
+
+
