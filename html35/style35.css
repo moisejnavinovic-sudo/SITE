@@ -1,19 +1,16 @@
-.title{
-color: green;
-font-family:'Times New Roman', sans-serif;
-text-align: center;}
-
-
-.title1{
-color: magenta;
-font-style: oblique;
-font-weight: 900;
-text-decoration: underline;}
-
 body{
-background-color: lawngreen; }
+font-family: 'Roboto', sans-serif;}
+
+h1{
+color: blue;}
+
+.title{
+text-align: center;}
+a{
+text-decoration: none;
+font-size: 20px;}
 
 img{
-margin-left: 250px;}
-a{
-margin-left: 200px;}
+border: 10px solid blue;
+border-radius: 50px;
+box-shadow: 5px 5px 5px cyan;}

@@ -1,0 +1,93 @@
+@import url('https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&display=swap');
+
+*{
+margin: 0;
+font-family: 'Inter', sans-serif;}
+
+section{
+background-position: center;
+background-repeat: no-repeat;
+background-size: cover;
+min-height: 100hv;
+position: relative;}
+
+#main{background-image: url(img1/bgMAIN.png);}
+
+#about{
+background-image: url(img1/bgABOUT.png);}
+
+#skills{
+background-image: url(img1/bgSKILLS.png);}
+
+#works{
+background-image: url(img1/bgWORKS.png);}
+
+#comments{
+background-image: url(img1/bgCOMMENTS.png);}
+
+.main-block, .about-block, skills-block,
+.works-block, .comments-block{
+display: flex;
+justify-content: center;
+align-items: center;
+min-height: 70vh;}
+
+.main-block{
+flex-direction: column;
+height: 100vh;}
+
+.main-content{
+width: 849px;
+height: 223px;
+background-image: url(img1/form1.png );
+background-repeat: no-repeat;
+background-size: contain;
+padding-left: 30px;}
+
+
+
+.main-title{
+color: #2B2D35;
+font-size: 80px;
+padding-top: 67px;}
+
+.planet{
+width: 405px;
+height: 330px;
+position: relative;
+left: 640px;
+bottom: 240px;
+transform: rotate(176deg);}
+
+
+.main-title{
+z-index: 1;}
+
+
+.main-subtitle{
+color: #2b2D35;
+font-size: 20px;
+font-family: 'Comfortaa';}
+
+.button{
+width: 200px;
+height: 60px;
+border-radius: 100px;
+border: 2px solid black;
+background: #BBFF2C;
+display: flex;
+justify-content:center;
+align-items: center;
+margin-top: 20px;
+box-shadow: 5px 5px violet;}
+
+.button a{
+font-size: 20px;
+text-decoration: none;}
+
+.button{
+transition-duration: 0.3s;}
+
+.button:hover{
+background: springgreen;}
+
