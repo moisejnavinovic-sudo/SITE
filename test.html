@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>TEST</title>
+<style>
+
+.rectangle{
+width: 500px;
+height: 120px;
+background-color: black;
+animation-name: change-color;
+animation-duration: 7s;
+animation-iteration-count: infinite;
+animation-direction: alternate;}
+
+.rectangle1{
+width: 500px;
+height: 120px;
+background-color: black;
+animation-name: move;
+animation-duration: 5s;
+animation-iteration-count: infinite;
+animation-direction: alternate;}
+
+
+
+
+
+@keyframes change-color{
+from{background-color: magenta;}
+25%{background-color: cyan;}
+25%{background-color: blue;}
+to{background-color: lawngreen;}}
+
+@keyframes move{
+  from{transform: translateX(0);}
+  to{transform: translateX(400px);}
+
+
+
+</style>
+
+
+</head>
+<body>
+
+<div class = 'rectangle'></div>
+
+<div class = 'rectangle1'></div>
+
+
+
+
+
+</body>
+</html>
