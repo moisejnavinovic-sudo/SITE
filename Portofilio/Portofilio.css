@@ -113,29 +113,6 @@ animation-direction: alternate;}
 from{transform: rotate(-15deg), translateY(10px);}
 to{transform: rotate(+15deg) translateY(70px);}}
 
-.moving-cloud{
-background: url(img/cloud.png);
-background-repeat: no-repeat;
-width: 200px;
-height: 230px;
-transform: rotate(-15deg);
-position: absolute;
-bottom: 30px;
-left: 30px;}
-
-.moving-cloud{
-animation-name: cloud-move;
-animation-duration: 2s;
-animation-iteration-count: infinite;
-animation-direction: alternate;}
-
-@keyframes cloud-move{
-from{transform: translateY(30px);}
-to{transform: translateX(90px);}}
-
-
-
-
 .title{
 padding-top: 100px;
 text-align: center;
