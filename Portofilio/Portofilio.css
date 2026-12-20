@@ -102,16 +102,10 @@ position: absolute;
 bottom: 30px;
 left: 30px;}
 
-.moving-planet{
-animation-name: planet-move;
-animation-duration: 2s;
-animation-iteration-count: infinite;
-animation-direction: alternate;}
 
 
-@keyframes planet-move{
-from{transform: rotate(-15deg), translateY(10px);}
-to{transform: rotate(+15deg) translateY(70px);}}
+
+
 
 .title{
 padding-top: 100px;
@@ -159,5 +153,68 @@ font-family: 'Comfortaa';}
 
 .about-card{
 padding-bottom: 20px;}
+
+.skills-card{
+background-image: url(img/form3.png);
+background-repeat: no-repeat;
+height: 450px;
+display: flex;
+flex-direction: column;
+align-items: center;
+margin-top: 100px;
+padding-left: 10px;}
+
+.skills-card p{
+color: #000;
+font-size: 18px;
+margin-top: 80px;
+margin-bottom: 30px;
+text-align: center;
+max-width: 500px;
+font-family: 'Comfortaa';}
+
+@keyframes planet-move{
+from{transform: rotate(-15deg), translateY(10px);}
+to{transform: rotate(+15deg) translateY(70px);}}
+
+.moving-planet2{
+background: url(img/moving-planet2.png);
+background-repeat: no-repeat;
+width: 208px;
+height: 200px;
+position: absolute;
+bottom: 70px;
+left: 0;}
+
+.moving-cloud{
+background: url(img/cloud.png);
+background-repeat: no-repeat;
+width: 208px;
+height: 200px;
+position: absolute;
+bottom: 70px;
+left: 0;}
+
+.moving-planet, .moving-planet2, .moving-cloud{
+animation-name: planet-move;
+animation-duration: 2s;
+animation-iteration-count: infinite;
+animation-direction: alternate;}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
