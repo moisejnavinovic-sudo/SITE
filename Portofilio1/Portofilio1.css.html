@@ -4,6 +4,9 @@
     <meta charset="UTF-8">
     <title>Portofilio_1</title>
 <link rel = 'stylesheet' href = 'Portofilio1.css'>
+    <link
+  rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css">
 </head>
 <body>
 
@@ -19,30 +22,19 @@
                 Личная страница разработчика
             </p>
         </div>
-
-        <div class = 'moving-planet'>
-
-        </div>
-
-        <div class = 'button'>
+         <div class = 'button'>
             <a href = '#'>Подробнее</a>
+
+<div class = 'moving-planet'></div>
+
         </div>
 
 
-
-
-<!--        <div class = 'planet'>-->
-<!--        <img src = 'img/planet.png'>-->
-<!--         </div>-->
-
-        <div class = 'scene'>
-            <img src = 'img1/planet.png' alt = 'photo' class = 'card-3d'>
         </div>
-
-
 
 
     </div>
+
 </section>
 
 <section id = 'about'>
@@ -64,28 +56,135 @@
                 <p>Возраст: 24</p>
                 <p>Дата рождения: 1999</p>
             </div>
-        </div>
 
+        </div>
+<div class = 'moving-cloud'></div>
     </div>
+
 </section>
 
 <section id = 'skills'>
+    <h1 class = 'title'>НАВЫКИ</h1>
     <div class = 'skills-block'>
+        <div class = 'skills-card'>
+            <p>ЭТОТ САЙТ Я СДЕЛАЛА В РАМКАХ ОБУЧЕНИЯ ШКОЛЫ
+            ROCKET TECH SCHOOL
+            </p>
+            <div class = 'Languages'>
+                <img src = 'img1/html.png' width = '70'>
+                <img src = 'img1/css.png' width = '70'>
+                <img src = 'img1/js.png' width = '70'>
+            </div>
+            <div class = 'button'>
+                <a href = '#'>Смотреть работы</a>
+            </div>
+        </div>
 
     </div>
+    <div class = 'moving-planet2'></div>
 </section>
 
 <section id = 'works'>
+    <h1 class = 'title'>РАБОТЫ</h1>
     <div class = 'works-block'>
+
+
+
+       <div class="swiper mySwiper">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide"><img src = 'img1/work1.png'></div>
+        <div class="swiper-slide"><img src = 'img1/work2.png'></div>
+        <div class="swiper-slide"><img src = 'img1/work3.png'></div>
+
+</div>
+   <div class="swiper-button-next"></div>
+      <div class="swiper-button-prev"></div>
+
+
+
+
+    </div>
 
     </div>
 </section>
 
 <section id = 'comments'>
+    <h1 class = 'title'>ОТЗЫВЫ</h1>
     <div class = 'comments-block'>
+        <div class = 'comment-card'>
+            <img src = 'img1/photo1.png'>
+            <h3>Владимир</h3>
+            <p>Основатель Rocket Tech School</p>
+        </div>
+        <div class = 'comment'>
+            <p>Эта девочка проходила обучение веб разработке 4 месяца,
+            и уже создаёт сложные сайты</p>
+        </div>
+
+        <div class = 'comment-card'>
+            <img src = 'img1/photo2.png'>
+            <h3>Диана</h3>
+            <p>Product Lead Rocket Tech School</p>
+        </div>
+        <div class = 'comment'>
+            <p>
+                Очень хорошо пишет код.
+                Отличная оптимизация сайта.
+                Современно, стильно, молодёжно
+            </p>
+        </div>
 
     </div>
 </section>
+
+<footer>
+    <div class = 'footer-info'>
+        <p>ДИАНА КОРНИГОР</p>
+        <p>Личный сайт разработчика</p>
+    </div>
+    <div class = 'footer-year'>
+        <p>@ 2023</p>
+    </div>
+    <div class = 'footer-links'>
+        <a href = '#'>
+            <img src = 'img1/facebook.svg'>
+        </a>
+        <a href = '#'>
+            <img src = 'img1/instagram.svg'>
+        </a>
+        <a href = '#'>
+            <img src = 'img1/telegram.svg'>
+        </a>
+        <a href = '#'>
+            <img src = 'img1/discord.svg'>
+        </a>
+    </div>
+</footer>
+
+
+<section id = 'extra'>
+
+    <h1 class = 'title'>Дополнительно</h1>
+    <div class="swiper mySwiper">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide"><img src = 'img1/fantasy.jpg'></div>
+        <div class="swiper-slide"><img src = 'img1/space1.jpg'></div>
+        <div class="swiper-slide"><img src = 'img1/planet1.jpg'></div>
+          <div class="swiper-slide"><img src = 'img1/space2.jpg'></div>
+        <div class="swiper-slide"><img src = 'img1/space3.jpg'></div>
+        <div class="swiper-slide"><img src = 'img1/space4.jpg'></div>
+        <div class="swiper-slide"><img src = 'img1/town1.jpg'></div>
+        <div class="swiper-slide"><img src = 'img1/town2.jpg'></div>
+        <div class="swiper-slide"><img src = 'img1/town3.jpg'></div>
+      </div>
+      <div class="swiper-button-next"></div>
+      <div class="swiper-button-prev"></div>
+
+    </div>
+</section>
+
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.js"></script>
 
 <script src = 'portofilio1.js'></script>
 </body>
