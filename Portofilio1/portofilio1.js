@@ -33,7 +33,7 @@ else if (window.scrollY >= h) {
 classLink = '.about-link';}
 
 else {
-classLink = '.main-link';}};
+classLink = '.main-link';}
 
 
 let activeBtn = document.querySelector('.active');
@@ -41,7 +41,7 @@ let newActiveBtn = document.querySelector(classLink);
 
 if (!newActiveBtn.classList.contains('active')){
 newActiveBtn.classList.add('active');
-activeBtn.classList.remove('active')};
+activeBtn.classList.remove('active')}};
 
 
 
