@@ -291,6 +291,34 @@ letter-spacing: 1.5px;}
 .footer-links a{
 margin-right: 15px;}
 
+#extra{
+background-image: url(img/space4.jpg);}
+
+.title{
+text-shadow: 3px 3px blue;}
+
+.swiper-wrapper{
+position: absolute;
+left: 270px;
+bottom: 170px;}
+
+
+ .swiper {
+        width: 60%;
+        height: 60%;
+      }
+
+
+      .swiper-slide img {
+
+        width: 40%;
+        height: 20%;
+        object-fit: cover;
+        padding-top: 600px;}
+
+ .swiper pagination-bullet{
+        background-color: black;
+        opacity: 3;}
 
 
 

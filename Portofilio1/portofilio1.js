@@ -20,7 +20,10 @@ let classLink = '.main-link';
 window.onscroll = function(){
 let h = document.documentElement.clientHeight;
 
-if (window.scrollY >= h*4 ) {
+if (window.scrollY >= h*5 ) {
+classLink = '.extra-link';}
+
+else if (window.scrollY >= h*4 ) {
 classLink = '.comments-link';}
 
 else if (window.scrollY >= h*3 ) {
@@ -29,7 +32,7 @@ classLink = '.works-link';}
 else if (window.scrollY >= h*2 ) {
 classLink = '.skills-link';}
 
-else if (window.scrollY >= h) {
+else if (window.scrollY >= h ) {
 classLink = '.about-link';}
 
 else {

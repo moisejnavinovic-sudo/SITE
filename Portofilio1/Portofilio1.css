@@ -118,7 +118,7 @@ position: absolute;
 bottom: 70px;
 left: 0;}
 
-.moving-cloud{
+.moving-cloud, .moving-cloud1{
 background: url(img1/cloud.png);
 background-repeat: no-repeat;
 width: 208px;
@@ -127,7 +127,10 @@ position: absolute;
 bottom: 70px;
 left: 0;}
 
-.moving-planet, .moving-planet2, .moving-cloud{
+
+
+
+.moving-planet, .moving-planet2, .moving-cloud, .moving-cloud1{
 animation-name: planet-move;
 animation-duration: 2s;
 animation-iteration-count: infinite;
@@ -217,6 +220,8 @@ bottom: 70px;
 left: 0;}
 
 
+
+
 .works-block img{
 margin: 0 20px;
 width: 27%;}
@@ -291,6 +296,9 @@ margin-right: 15px;}
 #extra{
 background-image: url(img1/Basketball.jpg);}
 
+.title{
+text-shadow: 3px 3px blue;}
+
 .swiper-wrapper{
 position: absolute;
 left: 270px;
@@ -310,8 +318,9 @@ bottom: 170px;}
         object-fit: cover;
         padding-top: 400px;}
 
-        .swiper pagination-bullet{
-        background-color: green;}
+        .swiper-pagination-bullet{
+        background-color: magenta;
+        opacity: 3;}
 
 nav{
 position: fixed;
